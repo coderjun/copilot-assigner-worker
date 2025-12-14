@@ -1,0 +1,17 @@
+{
+  "name": "copilot-assigner-worker",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": ["cloudflare", "workers", "github", "copilot"],
+  "author": "Jun Heider",
+  "license": "MIT",
+  "description": "Cloudflare Worker to assign GitHub issues to Copilot coding agent",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
